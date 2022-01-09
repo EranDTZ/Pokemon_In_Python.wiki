@@ -13,7 +13,11 @@ This method works only on initialization of the game, it calculates for each age
 ![image](https://user-images.githubusercontent.com/90526270/148654557-cf324006-ce26-4799-99d9-2aea8eba5086.png)
 
 #### Allocate agents
-This method calculate for each agent, which Pokémon it should head to. It also send the command to the server.
+This method calculate for each agent, which Pokémon it should head to. It also sends the command to the server.
+The strategy for the allocating algorithm is rather simple, we use a greedy algorithm to decide which pokemon an agent should take.
+We first assign pokemons to the fastest agents currently in the game. This greedy method has brought us good grades without a lot of calculations. 
+
+The way we command the agent, is calculating the shortest path from it's location to the pokemon's. Then, we take the next node in the path's list and command the agent (using client.next_edge) to go to the next node. 
 
 #### Load pokemons and load agents
 These two methods are being called each iteration of the main loop of the game. 
