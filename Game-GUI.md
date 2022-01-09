@@ -1,3 +1,5 @@
+
+
 # GameGUI
 
 upon initialization of the game, we load the gameGUI with a screen object. The screen, its properties and it's size are set in the main file of the game before the main while loop of the game.
@@ -15,6 +17,9 @@ The higher the value of the pokemon, the more evolved the pokemon is.
 ![Untitled](https://user-images.githubusercontent.com/90526270/148655580-3fb4a4a6-3a47-4aa5-88e8-b769f214cdc0.png)
 
 We also drew the node IDs for debugging purposes. 
+
+an example of case #1 running for 10 seconds
+https://user-images.githubusercontent.com/90526270/148676768-e2cd3ede-52e8-4132-8474-31ac5b3d56b0.mp4
 
  
 
